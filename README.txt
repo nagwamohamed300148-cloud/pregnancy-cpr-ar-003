@@ -1,0 +1,1 @@
+Skill 03 - R212 integration build. Upload all extracted files to a separate skill03 folder on GitHub Pages. Open skill03/index.html over HTTPS, allow camera and scan marker03.png. Original GLB assets retained; mobile tracking, performance and clinical content require validation. Do not overwrite Skill 01.
