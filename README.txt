@@ -1,1 +1,3 @@
-Skill 03 - R212 integration build. Upload all extracted files to a separate skill03 folder on GitHub Pages. Open skill03/index.html over HTTPS, allow camera and scan marker03.png. Original GLB assets retained; mobile tracking, performance and clinical content require validation. Do not overwrite Skill 01.
+STATION 03 — GUIDED CLINICAL LAB
+Upload index.html only to existing repository first. Existing marker and targets.mind remain unchanged. Guided AR uses an anchored conceptual diagram, optional anatomy uses existing models. If anatomy files are missing, upload only missing files from models/ individually. Root fallback supports previously misplaced split files. Internet required for A-Frame/MindAR CDN. Clinical review and phone tracking tests pending. Rule-based feedback, not autonomous AI.
+Clinical reference: https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/adult-basic-life-support
